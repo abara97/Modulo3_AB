@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Hoteles - Contacto</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="node_modules/open-iconic/font/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Barra de navegación fija y responsive -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+        <a class="navbar-brand" href="./index.html">Guía de Hoteles</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item "><a class="nav-link" href="./index.html">Home</a></li>
+                <li class="nav-item "><a class="nav-link" href="./about.html">Nosotros</a></li>
+                <li class="nav-item "><a class="nav-link" href="./precios.html">Precios</a></li>
+                <li class="nav-item active"><a class="nav-link" href="./contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="jumbotron text-center">
+        <h1 class="display-4">Contacto y Reservas</h1>
+        <p class="lead">Déjanos tu consulta o comentario y te responderemos a la brevedad.</p>
+    </div>
+
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="./index.html">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+            </ol>
+        </nav>
+
+        <h2 class="mb-4">Envíanos un mensaje</h2>
+
+        <form>
+            <div class="form-row">
+                <div class="form-group col-sm-6">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre" required>
+                </div>
+                <div class="form-group col-sm-6">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" class="form-control" id="apellido" placeholder="Ingresa tu apellido" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-sm-9">
+                    <label for="domicilio">Domicilio</label>
+                    <input type="text" class="form-control" id="domicilio" placeholder="Calle y número">
+                </div>
+                <div class="form-group col-sm-3">
+                    <label for="provincia">Provincia / Estado</label>
+                    <select id="provincia" class="form-control">
+                        <option selected>Selecciona una opción...</option>
+                        <option>Buenos Aires</option>
+                        <option>Córdoba</option>
+                        <option>Madrid</option>
+                        <option>Lima</option>
+                        <option>Otra región</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="comentario">Comentario o Consulta</label>
+                <textarea class="form-control" id="comentario" rows="4" placeholder="Escribe aquí tu mensaje o consulta sobre disponibilidad..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="gridCheck">
+                    <label class="form-check-label" for="gridCheck">
+                        Quiero suscribirme al boletín para recibir promociones y novedades por email.
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary"><span class="oi oi-envelope-closed mr-2"></span>Enviar</button>
+        </form>
+    </div>
+
+    <!-- Footer con alineación izquierda, centro y derecha + componente address -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-4 d-flex flex-column text-left">
+                    <h5>Síguenos</h5>
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                    <a href="https://www.twitter.com" target="_blank">Twitter / X</a>
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                </div>
+                <div class="col-sm-4 text-center">
+                    <h5>Oficina Central</h5>
+                    <address>
+                        <span class="oi oi-home footer-icon"></span>Av. Siempre Viva 742, Piso 4<br>
+                        <span class="oi oi-phone footer-icon"></span>+54 11 4555-0199<br>
+                        <span class="oi oi-inbox footer-icon"></span>contacto@guiadehoteles.com
+                    </address>
+                </div>
+                <div class="col-sm-4 d-flex flex-column text-right">
+                    <h5>Navegación</h5>
+                    <a href="./about.html">Nosotros</a>
+                    <a href="./precios.html">Precios</a>
+                    <a href="./contacto.html">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts locales desde node_modules y script propio -->
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

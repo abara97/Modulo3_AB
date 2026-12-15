@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Hoteles - Inicio</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="node_modules/open-iconic/font/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Barra de navegación fija y responsive -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+        <a class="navbar-brand" href="./index.html">Guía de Hoteles</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item active"><a class="nav-link" href="./index.html">Home</a></li>
+                <li class="nav-item "><a class="nav-link" href="./about.html">Nosotros</a></li>
+                <li class="nav-item "><a class="nav-link" href="./precios.html">Precios</a></li>
+                <li class="nav-item "><a class="nav-link" href="./contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Jumbotron -->
+    <div class="jumbotron text-center">
+        <h1 class="display-4">Guía de Hoteles</h1>
+        <p class="lead">Encuentra los mejores destinos y alojamientos con promociones exclusivas.</p>
+    </div>
+
+    <!-- Carousel en la parte superior con controles de desplazamiento -->
+    <div id="carouselHoteles" class="carousel slide mb-4" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselHoteles" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselHoteles" data-slide-to="1"></li>
+            <li data-target="#carouselHoteles" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Resorts de Playa">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Resorts Frente al Mar</h3>
+                    <p>Hasta 25% de descuento en paquetes todo incluido esta temporada.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Hoteles Urbanos">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Escapadas Urbanas</h3>
+                    <p>Alojamientos de lujo en el corazón financiero y cultural de cada ciudad.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Experiencias Boutique">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Hoteles Boutique</h3>
+                    <p>Atención personalizada, spa y gastronomía de autor en destinos únicos.</p>
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselHoteles" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Anterior</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselHoteles" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Siguiente</span>
+        </a>
+    </div>
+
+    <div class="container">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item active" aria-current="page">Home</li>
+            </ol>
+        </nav>
+
+        <!-- Botones para Collapse y Multi-Collapse -->
+        <div class="mb-4">
+            <p>
+                <button class="btn btn-primary mr-2 mb-2" type="button" data-toggle="collapse" data-target="#funciona" aria-expanded="false" aria-controls="funciona">
+                    ¿Cómo funciona?
+                </button>
+                <button class="btn btn-primary mr-2 mb-2" type="button" data-toggle="collapse" data-target="#reserva" aria-expanded="false" aria-controls="reserva">
+                    ¿Dónde puedo reservar?
+                </button>
+                <button class="btn btn-primary mr-2 mb-2" type="button" data-toggle="collapse" data-target="#pago" aria-expanded="false" aria-controls="pago">
+                    ¿Cómo pago?
+                </button>
+                <button class="btn btn-info mb-2" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="funciona reserva pago">
+                    Mostrar / Ocultar Todos (Multi-Collapse)
+                </button>
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="collapse multi-collapse show" id="funciona">
+                        <div class="card card-body mb-3">
+                            <h5>¿Cómo funciona?</h5>
+                            <p class="mb-0">Busca entre cientos de hoteles verificados en todo el continente y compara tarifas en tiempo real sin cargos ocultos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="collapse multi-collapse show" id="reserva">
+                        <div class="card card-body mb-3">
+                            <h5>¿Dónde puedo reservar?</h5>
+                            <p class="mb-0">Contamos con alianzas en las principales capitales turísticas, playas paradisíacas y centros financieros del mundo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="collapse multi-collapse show" id="pago">
+                        <div class="card card-body mb-3">
+                            <h5>¿Cómo pago?</h5>
+                            <p class="mb-0">Aceptamos todas las tarjetas de crédito, transferencias bancarias y pagos flexibles directamente al llegar al alojamiento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4">
+
+        <!-- Listado de productos con Tooltips y Popovers en los títulos -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="mb-0">Nuestros Hoteles Destacados</h2>
+            <!-- Botón que abre el Modal -->
+            <button type="button" class="btn btn-outline-success" id="contactoBtn" data-toggle="modal" data-target="#contactoModal">
+                <span class="oi oi-bell mr-2"></span>¡Regístrate para ofertas!
+            </button>
+        </div>
+
+        <div class="row d-flex flex-wrap">
+            <!-- Card 1 -->
+            <div class="col-12 col-sm-6 col-md-4 d-flex">
+                <div class="card card-hotel d-flex flex-column justify-content-between">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hotel Barcelona">
+                    <div class="card-body">
+                        <h5 class="card-title" data-toggle="tooltip" data-placement="top" title="¡Las primeras reservas cuentan con traslados gratis desde el aeropuerto!">
+                            Hotel Barcelona <span class="badge badge-success">Nuevo</span>
+                        </h5>
+                        <h6 class="card-subtitle text-muted mb-2">España</h6>
+                        <p class="card-text">Ubicado en pleno centro histórico, a pasos de la playa y con desayuno buffet incluido.</p>
+                    </div>
+                    <div class="card-footer p-0 bg-transparent border-0">
+                        <button class="btn btn-primary btn-reserva" data-toggle="popover" title="Promoción Vigente" data-content="Consulta disponibilidad en recepción o contáctanos mediante el formulario."><span class="oi oi-plus mr-2"></span>Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-sm-6 col-md-4 d-flex">
+                <div class="card card-hotel d-flex flex-column justify-content-between">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hotel Buenos Aires">
+                    <div class="card-body">
+                        <h5 class="card-title" data-toggle="tooltip" data-placement="top" title="Incluye acceso libre al spa y gimnasio las 24 horas">
+                            Hotel Buenos Aires
+                        </h5>
+                        <h6 class="card-subtitle text-muted mb-2">Argentina</h6>
+                        <p class="card-text">Diseño moderno en el barrio de Palermo con terraza panorámica, piscina y gimnasio.</p>
+                    </div>
+                    <div class="card-footer p-0 bg-transparent border-0">
+                        <button class="btn btn-primary btn-reserva" data-toggle="popover" title="Promoción Vigente" data-content="3 noches al precio de 2 durante fines de semana."><span class="oi oi-plus mr-2"></span>Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-sm-6 col-md-4 d-flex">
+                <div class="card card-hotel d-flex flex-column justify-content-between">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hotel Lima">
+                    <div class="card-body">
+                        <h5 class="card-title" data-toggle="tooltip" data-placement="top" title="Desayuno gourmet peruano incluido en todas las tarifas">
+                            Hotel Lima
+                        </h5>
+                        <h6 class="card-subtitle text-muted mb-2">Perú</h6>
+                        <p class="card-text">Vista privilegiada al océano Pacífico en Miraflores, ideal para viajes de placer o negocios.</p>
+                    </div>
+                    <div class="card-footer p-0 bg-transparent border-0">
+                        <button class="btn btn-primary btn-reserva" data-toggle="popover" title="Promoción Vigente" data-content="Late check-out sin cargo sujeto a disponibilidad."><span class="oi oi-plus mr-2"></span>Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-sm-6 col-md-4 d-flex">
+                <div class="card card-hotel d-flex flex-column justify-content-between">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hotel Río de Janeiro">
+                    <div class="card-body">
+                        <h5 class="card-title" data-toggle="tooltip" data-placement="top" title="Servicio de sombrillas y reposeras incluido en Copacabana">
+                            Hotel Río de Janeiro
+                        </h5>
+                        <h6 class="card-subtitle text-muted mb-2">Brasil</h6>
+                        <p class="card-text">A una cuadra de Copacabana, habitaciones climatizadas y servicio de conserjería 24 horas.</p>
+                    </div>
+                    <div class="card-footer p-0 bg-transparent border-0">
+                        <button class="btn btn-primary btn-reserva" data-toggle="popover" title="Promoción Vigente" data-content="Bebida de bienvenida gratuita para todos los huéspedes."><span class="oi oi-plus mr-2"></span>Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-12 col-sm-6 col-md-4 d-flex">
+                <div class="card card-hotel d-flex flex-column justify-content-between">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hotel La Paz">
+                    <div class="card-body">
+                        <h5 class="card-title" data-toggle="tooltip" data-placement="top" title="Excursiones guiadas al centro histórico con descuento">
+                            Hotel La Paz
+                        </h5>
+                        <h6 class="card-subtitle text-muted mb-2">Bolivia</h6>
+                        <p class="card-text">Arquitectura colonial con todas las comodidades modernas en el corazón cultural de la ciudad.</p>
+                    </div>
+                    <div class="card-footer p-0 bg-transparent border-0">
+                        <button class="btn btn-primary btn-reserva" data-toggle="popover" title="Promoción Vigente" data-content="15% de descuento reservando con 15 días de anticipación."><span class="oi oi-plus mr-2"></span>Reservar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-12 col-sm-6 col-md-4 d-flex">
+                <div class="card card-hotel d-flex flex-column justify-content-between">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hotel Madrid">
+                    <div class="card-body">
+                        <h5 class="card-title" data-toggle="tooltip" data-placement="top" title="Ubicación estratégica frente a estación de metro Gran Vía">
+                            Hotel Madrid
+                        </h5>
+                        <h6 class="card-subtitle text-muted mb-2">España</h6>
+                        <p class="card-text">Elegancia y confort junto a la Gran Vía, con conexión directa al aeropuerto y metro.</p>
+                    </div>
+                    <div class="card-footer p-0 bg-transparent border-0">
+                        <button class="btn btn-primary btn-reserva" data-toggle="popover" title="Promoción Vigente" data-content="Cancelación gratuita hasta 48 horas antes del check-in."><span class="oi oi-plus mr-2"></span>Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal sobre el final del body invitando al usuario a dejar sus datos / registrarse -->
+    <div class="modal fade" id="contactoModal" tabindex="-1" role="dialog" aria-labelledby="contactoModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactoModalLabel">Regístrate y recibe promociones exclusivas</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="recipient-name" class="col-form-label">Nombre completo:</label>
+                            <input type="text" class="form-control" id="recipient-name" placeholder="Tu nombre y apellido">
+                        </div>
+                        <div class="form-group">
+                            <label for="recipient-email" class="col-form-label">Tu correo electrónico:</label>
+                            <input type="email" class="form-control" id="recipient-email" placeholder="usuario@ejemplo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message-text" class="col-form-label">Destino o consulta de interés:</label>
+                            <textarea class="form-control" id="message-text" rows="3" placeholder="Cuéntanos qué destino te gustaría visitar..."></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-success" data-dismiss="modal">Enviar registro</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer con alineación izquierda, centro y derecha + componente address -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-4 d-flex flex-column text-left">
+                    <h5>Síguenos</h5>
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                    <a href="https://www.twitter.com" target="_blank">Twitter / X</a>
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                </div>
+                <div class="col-sm-4 text-center">
+                    <h5>Oficina Central</h5>
+                    <address>
+                        <span class="oi oi-home footer-icon"></span>Av. Siempre Viva 742, Piso 4<br>
+                        <span class="oi oi-phone footer-icon"></span>+54 11 4555-0199<br>
+                        <span class="oi oi-inbox footer-icon"></span>contacto@guiadehoteles.com
+                    </address>
+                </div>
+                <div class="col-sm-4 d-flex flex-column text-right">
+                    <h5>Navegación</h5>
+                    <a href="./about.html">Nosotros</a>
+                    <a href="./precios.html">Precios</a>
+                    <a href="./contacto.html">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts locales desde node_modules y script propio -->
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
